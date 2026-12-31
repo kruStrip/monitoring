@@ -1,6 +1,59 @@
 {
   "history": [
     {
+      "time": "2026-12-31T01:36:05.907Z",
+      "checks": [
+        {
+          "id": "angular-react",
+          "ok": true,
+          "status": 200,
+          "ms": 231,
+          "error": "",
+          "title": "Справочник по Angular и React · Макаров Максим Николаевич"
+        },
+        {
+          "id": "git",
+          "ok": true,
+          "status": 200,
+          "ms": 150,
+          "error": "",
+          "title": "Справочник по Git и GitHub · Макаров Максим Николаевич"
+        },
+        {
+          "id": "mongodb",
+          "ok": true,
+          "status": 200,
+          "ms": 70,
+          "error": "",
+          "title": "Справочник по MongoDB · Макаров Максим Николаевич"
+        },
+        {
+          "id": "english",
+          "ok": true,
+          "status": 200,
+          "ms": 72,
+          "error": "",
+          "title": "Разговорный английский · Макаров Максим Николаевич"
+        },
+        {
+          "id": "sysprog",
+          "ok": true,
+          "status": 200,
+          "ms": 154,
+          "error": "",
+          "title": "Справочник по системному программированию · Макаров Максим Николаевич"
+        },
+        {
+          "id": "staryy",
+          "ok": false,
+          "status": 404,
+          "ms": 78,
+          "error": "",
+          "title": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-30T01:49:41.103Z",
       "checks": [
         {
@@ -1532,59 +1585,6 @@
           "ok": false,
           "status": 404,
           "ms": 80,
-          "error": "",
-          "title": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-12-01T09:49:33.231Z",
-      "checks": [
-        {
-          "id": "angular-react",
-          "ok": true,
-          "status": 200,
-          "ms": 308,
-          "error": "",
-          "title": "Справочник по Angular и React · Макаров Максим Николаевич"
-        },
-        {
-          "id": "git",
-          "ok": true,
-          "status": 200,
-          "ms": 142,
-          "error": "",
-          "title": "Справочник по Git и GitHub · Макаров Максим Николаевич"
-        },
-        {
-          "id": "mongodb",
-          "ok": true,
-          "status": 200,
-          "ms": 107,
-          "error": "",
-          "title": "Справочник по MongoDB · Макаров Максим Николаевич"
-        },
-        {
-          "id": "english",
-          "ok": true,
-          "status": 200,
-          "ms": 126,
-          "error": "",
-          "title": "Разговорный английский · Макаров Максим Николаевич"
-        },
-        {
-          "id": "sysprog",
-          "ok": true,
-          "status": 200,
-          "ms": 95,
-          "error": "",
-          "title": "Справочник по системному программированию · Макаров Максим Николаевич"
-        },
-        {
-          "id": "staryy",
-          "ok": false,
-          "status": 404,
-          "ms": 13,
           "error": "",
           "title": ""
         }
